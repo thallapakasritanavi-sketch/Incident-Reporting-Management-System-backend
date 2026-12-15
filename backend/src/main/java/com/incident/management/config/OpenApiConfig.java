@@ -17,7 +17,7 @@ import org.springframework.context.annotation.Configuration;
                 description = "REST API for reporting and resolving incidents with JWT authentication, role-based access control (REPORTER, RESOLVER), MongoDB persistence, and strict non-downgrading priority rules."
         ),
         servers = {
-                @Server(url = "http://localhost:8080", description = "Local Development Server")
+                @Server(url = "https://incident-reporting-management-system.onrender.com", description = "Local Development Server")
         },
         security = {
                 @SecurityRequirement(name = "bearerAuth")
